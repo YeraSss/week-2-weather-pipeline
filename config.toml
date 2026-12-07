@@ -1,0 +1,9 @@
+# Which cities and dates the pipeline fetches. Change this file, not the code.
+start_date = "2026-10-01"
+end_date = "2026-10-31"
+timezone = "Asia/Karachi"
+
+[cities]
+Karachi = [24.8607, 67.0011]
+Lahore = [31.5204, 74.3587]
+Islamabad = [33.6844, 73.0479]
