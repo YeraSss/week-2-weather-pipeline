@@ -1,1 +1,12 @@
 # Task 5: schedule the pipeline with GitHub Actions. See SPEC.md.
+# Until then, this placeholder only runs when you start it by hand, so your pushes do not fail.
+name: weather-pipeline
+
+on:
+  workflow_dispatch:
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Task 5 is not done yet. See SPEC.md."
